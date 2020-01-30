@@ -4,7 +4,7 @@ These docs are still a work in progress but they attempt to lay out how we plan 
 
 We are still in the very early stages of development.
 
-## How we differ from Stack Overflow/Exchange and other traditional Q&A platforms?
+## How do we differ from Stack Overflow/Exchange and other traditional Q&A platforms?
 
 We are different on a fundamental philosophical level, as well as a content and rules level. We will support many types of communities not just technical ones.
 
@@ -26,12 +26,23 @@ Since we are non profit, our main goal will be serving the community. We will ne
 
 We care more about high quality versatile answers rather than quality questions. Question votes will either be private or non existent.  Instead of linking duplicate questions, users can link answers from another question that also answers a different question. Answers will update to all linked places when edits are made. After all most people, people are looking for answers.
 
+Many tools will exist to allow the saving of answers. After a certain time or enough contributors, answers will not be able to be deleted without moderator interaction. If your answer becomes outdated, update it. If its not relevant anymore, you can flag the answer to be deleted and list the reasons why. Flags are different from reporting answers.
+
 More information on how this will work to come...
 
 ### **5. No race for reputation**
 
 Reputation, as it works on Stack Exchange, does not exist on Socratic Answers. Users will still be rewarded for good answers, but there will be little incentive for adding quick answers. Again, we are based around high quality answers not gaining reputation.
 
-### **6. We are welcoming to beginners and new comers **
+### **6. We are welcoming to beginners and new comers**
 
-As long as your question is understandable and well written, we are open too it. 
+As long as your question is understandable and well written, we are open too it. Most beginner questions, even those regarded as "Help Desk" questions, have the same solution detailed in an answer from a difference question. As such, the matching answer will be linked to the new question.  This allows all parties to be satisfied. The user who asked the question gets a great detailed answer explaining the solution to their problem and doesn't feel bad about asking a "duplicate question" and answers don't have to rewrite answers. This also promotes creating and contributing to high quality versatile answers as both the user who wrote the answer and those who contributed to it will receive rewards.
+
+### **7. Technical Sites: Certain Type of Opinion Questions are allowed**
+
+Stack Overflow is very inconsistent with opinion questions.  The official rules ban them, however many questions, especially old ones, are questions regarding best practice. These questions and answers are highly voted which often confuses new users into thinking they are allowed. It seems if your best practice question is popular enough, you will get up votes otherwise it will be closed as opinion based. Frankly, this is unfair. How do you know if other people have the same question?
+
+While communities will be able to moderate themselves, for technical sites, the following is a rule of thumb:
+
+- Best practice questions allowed as long as they are tagged with `best-practice`
+- General opinion questions (e.g. "Is mac or pc better for web development?") will have a different tag. Answers on questions marked general opinion will not be able to have accepted answers as there is no *right* answer. The upvote/downvote split will be visible. Answers can also be marked with a one word answer tag that will allow sorting based on the overall choice. For example, a "mac"/"pc" tag.
