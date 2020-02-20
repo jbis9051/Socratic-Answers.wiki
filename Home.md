@@ -32,7 +32,7 @@ More information on how this will work to come...
 
 ### **5. No race for reputation**
 
-Reputation, as it works on Stack Exchange, does not exist on Socratic Answers. Users will still be rewarded for good answers, but there will be little incentive for adding quick answers. Again, we are based around high quality answers not gaining reputation.
+Reputation, as it works on Stack Exchange, does not exist on Socratic Answers. Users will still be rewarded for good answers, but there will be little incentive for adding quick non-thought-out answers. Again, we are based around high quality answers not gaining reputation.
 
 ### **6. We are welcoming to beginners and new comers**
 
@@ -46,3 +46,20 @@ While communities will be able to moderate themselves, for technical sites, the 
 
 - Best practice questions allowed as long as they are tagged with `best-practice`
 - General opinion questions (e.g. "Is mac or pc better for web development?") will have a different tag. Answers on questions marked general opinion will not be able to have accepted answers as there is no *right* answer. The upvote/downvote split will be visible. Answers can also be marked with a one word answer tag that will allow sorting based on the overall choice. For example, a "mac"/"pc" tag.
+
+### Reputation
+
+Reputation, as it exists on StackExchange, doesn't exist on Socratic Answers. Firstly, all reputation is private. Your reputation is used for permissions. 
+
+Here are things that change your reputation. Remember, when you answer a question it will automatically be linked to the question you answer it on:
+
+| Action | Change |
+|---------|-----------|
+| An answer you author being upvoted | +1 | 
+| An answer you linked gets upvoted | +2 |
+| An answer you linked gets marked as a solution | +3 |
+| An answer you linked gets downvoted | -5 |
+| An answer/question you author being flagged, reviewed, and being removed for inappropriate content  | -20 | 
+| Linking an answer that gets flagged, reviewed, and being removed for inappropriate content   | -20 | 
+| Intentionally editing an answer to have inappropriate content | -6 * [the amount of links that answer has] | 
+| Intentionally editing a question to have inappropriate content | -5 | 
