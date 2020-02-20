@@ -24,9 +24,9 @@ Since we are non profit, our main goal will be serving the community. We will ne
 
 ### **4. We focus on answers**
 
-We care more about high quality versatile answers rather than quality questions. Question votes will either be private or non existent.  Instead of linking duplicate questions, users can link answers from another question that also answers a different question. Answers will update to all linked places when edits are made. After all most people, people are looking for answers.
+We care more about high quality versatile answers rather than quality questions. Question votes will either be private or non existent.  Instead of linking duplicate questions, users can link answers from another question that also answers a different question. Answers will update to all linked places when edits are made. After all, most people, people are looking for answers not questions.
 
-Many tools will exist to allow the saving of answers. After a certain time or enough contributors, answers will not be able to be deleted without moderator interaction. If your answer becomes outdated, update it. If its not relevant anymore, you can flag the answer to be deleted and list the reasons why. Flags are different from reporting answers.
+Many tools will exist to allow the saving of answers to make finding and linking them easy. After a certain time or enough contributors, answers will not be able to be deleted without moderator interaction. If your answer becomes outdated, update it. If its not relevant anymore, you can flag the answer to be deleted and list the reasons why. Flags are different from reporting answers. Reporting content is for inappropriate content that breaks the CoC.
 
 More information on how this will work to come...
 
@@ -56,10 +56,13 @@ Here are things that change your reputation. Remember, when you answer a questio
 | Action | Change |
 |---------|-----------|
 | An answer you author being upvoted | +1 | 
-| An answer you linked gets upvoted | +2 |
-| An answer you linked gets marked as a solution | +3 |
+| An answer you linked gets upvoted | +3 |
+| An answer you linked gets marked as a solution | +4 |
 | An answer you linked gets downvoted | -5 |
 | An answer/question you author being flagged, reviewed, and being removed for inappropriate content  | -20 | 
 | Linking an answer that gets flagged, reviewed, and being removed for inappropriate content   | -20 | 
 | Intentionally editing an answer to have inappropriate content | -6 * [the amount of links that answer has] | 
-| Intentionally editing a question to have inappropriate content | -5 | 
+| Intentionally editing a question to have inappropriate content | -10 | 
+
+
+The reputation's system is intended...
