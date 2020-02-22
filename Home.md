@@ -59,8 +59,8 @@ Here are things that change your reputation. Remember, when you answer a questio
 | An answer you linked gets upvoted | +3 |
 | An answer you linked gets marked as a solution | +4 |
 | An answer you linked gets downvoted | -5 |
-| An answer/question you author being flagged, reviewed, and being removed for inappropriate content  | -20 | 
-| Linking an answer that gets flagged, reviewed, and being removed for inappropriate content   | -20 | 
+| An answer/question you author being reported, reviewed, and being removed for inappropriate content  | -20 | 
+| Linking an answer that gets reported, reviewed, and being removed for inappropriate content   | -20 | 
 | Intentionally editing an answer to have inappropriate content | -6 * [the amount of links that answer has] | 
 | Intentionally editing a question to have inappropriate content | -10 | 
 
