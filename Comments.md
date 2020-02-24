@@ -1,0 +1,3 @@
+Comments have many purposes on Q&A sites. On Socratic Answers, comments can be place on questions and a specific linked answer. This means that a comment to one answer does NOT propagate to all links of this answer. There are two main reasons for this.
+
+Comments can help seek clarification for how a general answer applies to the question it is linked on. This is also especially helpful for technical newbies 
