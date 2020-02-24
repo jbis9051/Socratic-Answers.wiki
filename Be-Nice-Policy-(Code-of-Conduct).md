@@ -11,3 +11,19 @@ The only exception for using offensive language is for academic or informational
 Don't harass people.
 
 This isn't complicated. Don't be a jerk.
+
+## Free Speech vs Hate Speech
+
+**If you aren't sure if something you want to say falls into hate speech or not then you are probably better off not saying it.**
+
+Socratic Answers is all for free speech and healthy debates.  We are also against censorship. However, there comes a point when what someone says becomes hate speech. Hate speech is unproductive and hurtful to many.  Here's a couple tips when debating to avoid going into the offensive cateogry:
+
+1. Keep away from personal attacks
+
+People will easily get offended if you talk directly about them. Instead keep the discussion general. Don't go after them personally.
+
+2. Keep to the topic of the debate
+
+Don't try to attack a persons character. 
+
+....
