@@ -24,7 +24,7 @@ Since we are non profit, our main goal will be serving the community. We will ne
 
 ### **4. We focus on answers**
 
-We care more about high quality versatile answers rather than quality questions. Question votes will either be private or non existent.  Instead of linking duplicate questions, users can link answers from another question that also answers a different question. Answers will update to all linked places when edits are made. After all, most people, people are looking for answers not questions.
+We care more about high quality versatile answers rather than quality questions. Question votes will either be private or non existent.  Instead of linking duplicate questions, users can link answers from another question. Answers will update to all linked places when edits are made. After all, most people, people are looking for answers not questions. More on links and how they work can be found in the wiki page "What are links?".
 
 Many tools will exist to allow the saving of answers to make finding and linking them easy. After a certain time or enough contributors, answers will not be able to be deleted without moderator interaction. If your answer becomes outdated, update it. If its not relevant anymore, you can flag the answer to be deleted and list the reasons why. Flags are different from reporting answers. Reporting content is for inappropriate content that breaks the CoC.
 
