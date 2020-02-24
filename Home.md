@@ -1,6 +1,6 @@
 # Welcome to the Socratic Answers wiki!
 
-These docs are still a work in progress but they attempt to lay out how we plan to run the site. 
+These docs are still a work in progress but they attempt to lay out how we plan to run the site. Many of the things in this wiki mostly apply to technical sites.
 
 We are still in the very early stages of development.
 
