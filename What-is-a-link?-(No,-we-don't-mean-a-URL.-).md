@@ -2,7 +2,7 @@
 
 "Links", or Q&A pairs, are one of the fundamental design features that sets Socratic Answers apart from other sites. On Socratic Answers, questions and answers are individual entities independent of each other. When an answer is attached to a question, they become a Q&A pair...or "linked". This link cannot be undone (for the most part) without moderator intervention. All linked answers are displayed below the question. Answers can be linked to an unlimited number of questions, see privileges for more information. When an edit is made on an answer entity, all links are updated to reflect the change (for the technical nerds there is really only a single update, "links" are really code for foreign keys). The deletion of a question does not result in the deletion of the answers linked to it.
 
-## How do you handle general questions?
+## How do you handle general duplicate questions?
 
 > Let's say you have question A, answer 1, and Question B. Questions A and B are both about NullPointerExceptions (NPE) but have completely different code segments. Someone creates an answer for question A and links it (Question A and Answer 1 are linked). Should Answer 1 also be linked with Question B even though the code and solution is entirely different?
 
