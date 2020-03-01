@@ -11,3 +11,8 @@ In that specific case, the issue is so general it could be a multitude of things
 > Ok but that doesn't fix the specific issue in questions A or C which will leave the OP unsatisfied.
 
 Thats in part what comments are for. In cases like this, comments would be used to explain the OP how the general answer applies to the specific case and potentially contain code to solve the issue.
+
+## Does cross-site or cross-community linking exist? How does it work?
+
+Cross/inter-site answer linking will supported (only on Socratic Answers sites of course). This is to avoid someone simply block quoting an answer from a different site and earning rep off of someone else's/other peoples work.
+
