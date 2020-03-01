@@ -1,12 +1,12 @@
 # Welcome to the Socratic Answers wiki!
 
-These docs are still a work in progress but they attempt to lay out how we plan to run the site. Many of the things in this wiki mostly apply to technical sites.
+These docs are still a work in progress but they attempt to lay out how we plan to run the site. Many of the things in this wiki mostly apply to technical communities.
 
 We are still in the very early stages of development.
 
 ## How do we differ from Stack Overflow/Exchange and other traditional Q&A platforms?
 
-We are different on a fundamental philosophical level, as well as a content and rules level. We will support many types of communities not just technical ones.
+Socratic Answers differs from existing Q & A sites in many different ways including fundamental different views on how a site like this should be managed and the rules and content that will exist.
 
 ### **1. We Are Open Source**
 
@@ -14,13 +14,15 @@ Our software will always be open source. We believe this will lead to better sof
 
 ###  **2. We never share data**
 
-This is a commitment made since the founding of the project. We will never share your data with ad agencies or third party marketing teams.  We do not use Google Analytics, Facebook social media buttons, or include anything on our site that is known to allow third parties to track users.
+This is a commitment made since the founding of Socratic Answers. We will never share your data with ad agencies or third party marketing teams.  We do not use Google Analytics, Facebook social media buttons, or include anything on our site that is known to allow third parties to track users.
 
 ### **3. We are non profit**
 
 Currently, we do not have an official 501(c)3 designation, however we plan to get it soon. 
 
 Since we are non profit, our main goal will be serving the community. We will never prioritize profits.
+
+We will probably raise money through donations.
 
 ### **4. We focus on answers**
 
